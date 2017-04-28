@@ -4,3 +4,4 @@ Welcome to the DEploid wiki!
  - Input
  - Output
  - Bug report
+ - [Citation](citation.md)

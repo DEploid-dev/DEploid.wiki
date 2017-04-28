@@ -4,4 +4,4 @@ Welcome to the DEploid wiki!
  - Input
  - Output
  - Bug report
- - [Citation](https://github.com/mcveanlab/DEploid/wiki/citation)
+ - [Citation](./citation)

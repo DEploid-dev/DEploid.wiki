@@ -13,7 +13,7 @@ utilities/dataExplore.r -vcf data/exampleData/PG0415-C.eg.vcf.gz \
 
 ![PG0415_data](_static/PG0415-CaltVsRefAndWSAFvsPLAF.png "PG0415-C data explore")
 
-Deconvolution without filtering will over-fit the model with extra strains. For example
+We observe a small number of heterozygous sites with high coverage, which can potentially mislead our model to over-fit the data with additional strains
 
 ```bash
 ./dEploid -vcf data/exampleData/PG0415-C.eg.vcf.gz \

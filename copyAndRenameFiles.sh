@@ -8,3 +8,5 @@ cp ../docs/FAQ.md .
 cp ../docs/_static/PG0415-CaltVsRefAndWSAFvsPLAF.png _static/
 cp ../docs/_static/PG0415-CNopanel.filtered.ring.png _static/
 cp ../docs/_static/PG0415-CNopanel.ring.png _static/
+cp ../docs/_static/PG0400-Csigma10.ring.png _static/
+cp ../docs/_static/PG0400-Csigma5.ring.png _static/

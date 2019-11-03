@@ -5,3 +5,4 @@ Welcome to the DEploid wiki!
  - Output
  - [Bug report](./Bug-report)
  - [Citation](./Citing-DEploid)
+ - [FAQ](./FAQ)
